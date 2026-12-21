@@ -2,6 +2,14 @@
 
 A right-to-left login and registration UI with a two-stage sign-up flow.
 
+## Screen previews
+
+Static previews rendered from the Android XML layouts. Runtime content and custom controls may differ.
+
+| [Login](app/src/main/res/layout/activity_login.xml) | [Create account](app/src/main/res/layout/activity_register.xml) | [Complete registration](app/src/main/res/layout/activity_register2.xml) |
+| :---: | :---: | :---: |
+| <img src="docs/screens/activity_login.png" width="235" alt="Login"> | <img src="docs/screens/activity_register.png" width="235" alt="Create account"> | <img src="docs/screens/activity_register2.png" width="235" alt="Complete registration"> |
+
 ## How it works
 
 The new-account action opens the first registration activity. Continue opens the second form, whose final action returns to login. These activities demonstrate navigation and form layout.
